@@ -29,3 +29,5 @@ In rare cases, a draw can occur  when both players' crystals are protected by tr
 ## Controls
 Left-click to select and move pieces, right-click to cancel. Press ESC to quit.
 
+**There is no Gamepad Support**
+
