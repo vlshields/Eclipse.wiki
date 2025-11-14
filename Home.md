@@ -4,6 +4,6 @@ This is the Eclipse wiki.
 
 # Links
 
-## New Players
+## Gameplay and Installation
 - [Installation](https://github.com/vlshields/Eclipse/wiki/Installation)
 - [How to Play](https://github.com/vlshields/Eclipse/wiki/How-to-play)
