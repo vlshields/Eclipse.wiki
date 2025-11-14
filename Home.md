@@ -7,4 +7,4 @@ This is the Eclipse wiki.
 ## Gameplay and Installation
 - [Installation](https://github.com/vlshields/Eclipse/wiki/Installation)
 - [How to Play](https://github.com/vlshields/Eclipse/wiki/How-to-play)
--[Single Player](https://github.com/vlshields/Eclipse/wiki/Single-Player-Mode)
+- [Single Player](https://github.com/vlshields/Eclipse/wiki/Single-Player-Mode)
