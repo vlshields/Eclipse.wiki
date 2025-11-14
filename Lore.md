@@ -98,3 +98,110 @@ that ever existed, containing the essence of every star in the sky. Its destruct
 plunge the world into eternal darkness, making it the most precious and vulnerable piece on
 the battlefield. The crystal's pure radiance is so intense that it can only be approached
 by those with the strongest connection to the light.
+
+### Darkness/Shadow
+
+**Rank 10: Void Lord (1 piece, can move)**
+
+Supreme commander - Born from the space between stars, the Void Lord embodies the
+primordial darkness that existed before creation. Their very presence absorbs light and
+hope, creating fields of despair that weaken enemy resolve. They command through fear and
+respect, having survived since the universe's first shadow. Only the most cunning
+infiltrator can approach close enough to strike at this master of darkness.
+
+**Rank 9: Eclipse General (1 piece, can move)**
+
+Elite battlefield commander - This ancient strategist orchestrated the Great Eclipse that
+once nearly consumed all light from the world. They understand darkness not as evil, but as
+the necessary balance to light's overwhelming brilliance. Their tactical mind operates on
+multiple levels, seeing patterns and possibilities that escape lesser beings. Under their
+command, shadow forces move with perfect coordination, like a living extension of the night
+itself.
+
+**Rank 8: Dusk Captain (2 pieces, can move)**
+
+Tactical field leaders - These twilight warriors emerged during the last moments of dying
+days, when light and shadow exist in perfect balance. They have mastered the art of
+fighting in liminal spaces where visibility shifts constantly. Each captain carries the
+wisdom of countless sunsets, understanding that darkness is not the absence of light but
+its eternal partner. Their leadership brings calm certainty to the chaos of battle.
+
+**Rank 7: Shade Knight (3 pieces, can move)**
+
+Heavy cavalry units - Mounted on steeds of living shadow, these knights phase in and out of
+reality as they charge. Their dark lances can pierce through any light-based defenses,
+striking at the very essence of their enemies. They move silently across battlefields like
+moving patches of night, their presence felt rather than seen. Each knight's armor is woven
+from the darkness of a moonless night, providing protection that conventional weapons
+cannot penetrate.
+
+**Rank 6: Gloom Sergeant (4 pieces, can move)**
+
+Squad leaders - Veterans who have learned to weaponize melancholy and despair, these
+sergeants drain the fighting spirit from their enemies. They survived the Radiant Purges
+when light forces attempted to eliminate all darkness from the world. Their experience
+teaches younger shadows how to find strength in the spaces between certainties. Each earned
+their rank by protecting fellow shadows during the brightest and most dangerous battles.
+
+**Rank 5: Shadow Striker (4 pieces, can move)**
+
+Mobile assault specialists - These assassins move through darkness like water flows
+downhill, always finding the path of least resistance to their targets. They specialize in
+psychological warfare, using fear and uncertainty as weapons alongside their physical
+skills. Their attacks come from impossible angles, striking from shadows that shouldn't
+exist. In their hands, darkness itself becomes a weapon that can cut through the strongest
+light-forged armor.
+
+**Rank 4: Umbral Guard (4 pieces, can move)**
+
+Defensive specialists - These protectors create zones of impenetrable darkness that shield
+their allies from enemy sight and magic. They have sworn oaths to preserve the balance
+between light and shadow, understanding that total victory for either side would destroy
+the world. Their shields absorb light-based attacks, growing stronger the more radiance
+strikes them. They stand as immovable barriers against the aggressive expansion of
+illumination.
+
+**Rank 3: Shadow Shaman (5 pieces, can move)**
+
+Mystical warriors - These wise practitioners understand that darkness is not evil but
+necessary, channeling shadow magic for protection and healing. They can sense the hidden
+connections between all dark places, using this network for communication and travel. Their
+most sacred ability is the power to safely disarm light-based traps, understanding their
+energy patterns well enough to harmlessly disperse them. They serve as the spiritual guides
+for all shadow forces.
+
+**Rank 2: Murk Soldier (8 pieces, can move)**
+
+Infantry with scout movement - These nimble warriors flow through shadows like smoke, their
+enhanced mobility making them perfect for reconnaissance missions. They can compress their
+forms to slip through the smallest gaps, emerging where enemies least expect them. Their
+weapons are forged from crystallized darkness, striking with the weight of midnight itself.
+Though individually weak, their speed and stealth make them valuable assets in any shadow
+campaign.
+
+**Rank 1: Shadow Infiltrator (1 piece, can move)**
+
+Stealth reconnaissance unit - A master of absolute stealth, this infiltrator can become one
+with any shadow, moving unseen even in broad daylight. They have trained to suppress even
+their own thoughts, becoming truly invisible to both physical and magical detection. Their
+greatest skill is the ability to create momentary bursts of blinding light, using the
+enemy's own element against them. Even the mighty Radiant Lord cannot sense their presence
+until the killing blow is already falling.
+
+**Rank 0: Darkness Trap (6 pieces, immobile)**
+
+Immobile defensive hazards - These manifestations of concentrated darkness create zones
+where light cannot exist, instantly extinguishing torches and magical illumination. When
+triggered by enemy movement, they release waves of despair and confusion that can drive
+attackers to madness. They serve as the Shadow army's silent sentinels, reporting enemy
+movements through the dark network that connects all shadows. Only those who truly
+understand the nature of darkness can safely disarm these potent guardians.
+
+**Rank -1: Crystal of Darkness (1 piece, immobile)**
+
+Must be protected to win - The primordial source of all shadows, this crystal exists in a
+state of anti-light that absorbs all illumination around it. Ancient beyond measure, it was
+formed from the first shadow cast by the first light, creating the eternal balance that
+maintains reality. Its destruction would flood the world with unbearable radiance, burning
+away all subtlety and mystery. The crystal's dark radiance is so profound that approaching
+it requires one to abandon all fear of the unknown.
