@@ -1,6 +1,6 @@
 ## The Armies
 
-### LIGHT ARMY 
+### Light 
 
 **Rank 10: Radiant Lord (1 piece, can move)**
 
