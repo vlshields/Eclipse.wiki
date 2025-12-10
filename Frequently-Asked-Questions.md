@@ -4,12 +4,12 @@ The game now launches in fullscreen! If you prefer windowed mode, hit the 'f' ke
 
 ## Why is there no victory screen if there is a draw?
 
-These rare circumstances, either player must surrender (by selecting the surrender button).
+If there is a draw, either player must surrender (by selecting the surrender button).
 
 ## Will there be more difficulty levels in Single Player mode?
 
-Probably not, but there may be additional rules added later that could make the game more difficult.
+Probably not, but there may be additional rules added later that could make the game more difficult. As for now, the focus for the official release will smooth gameplay, fixing bugs, and polishing the cosmetics. New features will be avoided.
 
 ## What will these rules be?
 
-Probably new game modes. I'm open to ideas :) 
+This depends on player feedback! Feel free to open a discussion here in github or in the game's official [itch.io page](https://pots-and-pans.itch.io/eclipse). I'll be responding to all feedback!
