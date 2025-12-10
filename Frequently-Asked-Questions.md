@@ -1,6 +1,6 @@
 ## Fullscreen?
 
-Unfortunately its not on the agenda. It would take recreating every asset in the game so that things would scale properly. I made the classic mistake of drawing the assets without scaling in mind. I don't want to rule out the possibility but it is very very unlikely.
+The game now launches in fullscreen! If you prefer windowed mode, hit the 'f' key or F11. Shift + f or F11 to return to fullscreen.
 
 ## Why is there no victory screen if there is a draw?
 
