@@ -7,7 +7,7 @@ The game can be won by capturing the oposing armies' vital crystal or all of the
 ## Setup
 During the setup phase, place your pieces in your starting zone (Light uses rows 1-4, Shadow uses rows 7-10). 
 Click a piece from the sidebar, then click where to place it. Remember that once you place a piece, you cannot swap its location. Choose
-your placement carefully.
+your placement carefully. Your Crystal can only be placed in the two back rows. This will be highlighted for the player in green during board setup. Most players chose to place traps (rank 0 pieces) surrounding their crystal.
 
 ## Movement and Combat
 Most pieces move one square horizontally or vertically. Rank 2 pieces can move multiple squares in straight lines. Barriers/Traps (rank 0) and Crystals cannot move.
