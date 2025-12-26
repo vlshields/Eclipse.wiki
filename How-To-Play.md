@@ -27,7 +27,7 @@ Capture the enemy Crystal to win instantly, or eliminate all enemy pieces that c
 In rare cases, a draw can occur  when both players' crystals are protected by traps and each player has one remaining piece which is not a saint/shaman.
 
 ## Controls
-Left-click to select and move pieces, right-click to cancel. Press ESC to quit.
+Left-click to select and move pieces, right-click to cancel. Press ESC to quit.F11 to toggle fullscreen.
 
 **There is no Gamepad Support**
 
