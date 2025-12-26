@@ -12,6 +12,9 @@ Player1 can then share the server IP and game code with Player2, who is presumab
 <img width="2560" height="1440" alt="enter_ip" src="https://github.com/user-attachments/assets/e168f62f-2f76-42aa-9d42-af53cc885136" />
 
 Please give multiplayer a try and let me know if you run into any issues!
+
+**Edit: The game code in the third screenshot should say 1502 not 1509. Also, apologies for the stretched images, I am not sure why that's happening**
+
 ## Troubleshooting
 
 **What to do if there as a refused to connect error?**
