@@ -2,9 +2,9 @@
 
 The game now launches in fullscreen! If you prefer windowed mode, hit the 'f' key or F11. Shift + f or F11 to return to fullscreen.
 
-## Why is there no victory screen if there is a draw?
+## Neither I nor my opponent can move our pieces, what happened?
 
-If there is a draw, either player must surrender (by selecting the surrender button).
+This is a rare case where both players don't have any movable pieces left. To be clear, the rare case is when the game does not recognize when there are no movable pieces left on the board. This is because "movable_piece" is a boolean attribute that is immutable. However, when a piece, for example, is gridlocked by traps, that piece is also not movable. Another case is when the Crystal of each player is hidden behind bombs, and both players don't have any rank 3 pieces left.This is a large part of the delay of the official release.
 
 ## Will there be more difficulty levels in Single Player mode?
 
